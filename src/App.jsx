@@ -177,13 +177,13 @@ export default function App() {
                     {/* Address */}
                     <div className="form-group">
                         <label htmlFor="address">Address</label>
-                        <textarea
+                        <input
+                            type="text"
                             id="address"
                             name="address"
                             value={formData.address}
                             onChange={handleChange}
                             placeholder="Enter your address"
-                            rows="3"
                         />
                         {errors.address && (
                             <span className="error">{errors.address}</span>
